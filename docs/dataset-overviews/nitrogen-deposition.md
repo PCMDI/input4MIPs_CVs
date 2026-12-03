@@ -32,7 +32,7 @@ because the discontinuity going from pre-industrial control `FZJ-CMIP-nitrogen-1
 to historical `FZJ-CMIP-nitrogen-2-0` is expected to introduce smaller issues
 than using `FZJ-CMIP-nitrogen-1-2` over the historical period.
 Modelling teams should record the version of the forcing files they use following the CMIP7 guidance
-(see the 5<sup>th</sup> dot point here https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_modellers/#1-requirements-expectations).
+(see the 5<sup>th</sup> dot point here [https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_modellers/#1-requirements-expectations](https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_modellers/#1-requirements-expectations)).
 
 ### ScenarioMIP
 
