@@ -1,0 +1,8 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "imperialcollege-amip-hadisst1p1-1-0",
+    "type": "source",
+    "dataset_category": [
+        "sstsandseaice"
+    ]
+}

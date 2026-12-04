@@ -1,0 +1,8 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "imperialcollege-piclim-deltasst-cnrm-esm2-1-abrupt-4xco2-1-0",
+    "type": "source",
+    "dataset_category": [
+        "sstsandseaice"
+    ]
+}

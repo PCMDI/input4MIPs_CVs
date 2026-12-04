@@ -1,0 +1,8 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "imperialcollege-piclim-deltasst-hadgem3-gc31-ll-abrupt-4xco2-1-0",
+    "type": "source",
+    "dataset_category": [
+        "sstsandseaice"
+    ]
+}

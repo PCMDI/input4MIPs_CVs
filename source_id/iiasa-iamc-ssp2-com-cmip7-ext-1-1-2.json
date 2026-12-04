@@ -1,0 +1,8 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "iiasa-iamc-ssp2-com-cmip7-ext-1-1-2",
+    "type": "source",
+    "dataset_category": [
+        "emissions"
+    ]
+}
