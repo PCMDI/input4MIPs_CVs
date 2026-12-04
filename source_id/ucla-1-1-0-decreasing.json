@@ -1,0 +1,8 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "ucla-1-1-0-decreasing",
+    "type": "source",
+    "dataset_category": [
+        "emissions"
+    ]
+}
