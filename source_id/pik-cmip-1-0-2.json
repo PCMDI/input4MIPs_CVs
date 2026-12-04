@@ -1,0 +1,8 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "pik-cmip-1-0-2",
+    "type": "source",
+    "dataset_category": [
+        "population"
+    ]
+}
