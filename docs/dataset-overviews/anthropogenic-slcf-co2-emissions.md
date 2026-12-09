@@ -48,7 +48,7 @@ do not need to be rerun if such a rerun is not possible.
 Modelling teams that have not begun their simulations should, however,
 use the latest version of the aviation emission forcings as specified above.
 Modelling teams should record the version of the forcing files they use following the CMIP7 guidance
-(see the 5<sup>th</sup> dot point here https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_modellers/#1-requirements-expectations).
+(see the 5<sup>th</sup> dot point here [https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_modellers/#1-requirements-expectations](https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_modellers/#1-requirements-expectations)).
 
 If any modelling centres run simulations
 with both the `IIASA-IAMC-*-1-1-2` and `IIASA-IAMC-*-1-1-1` aviation emissions forcing,

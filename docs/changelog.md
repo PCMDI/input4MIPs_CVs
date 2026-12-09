@@ -79,7 +79,7 @@ of rst and use slightly different categories.
 
 ### 🆕 Features
 
-- Added the PolMIP datasets into our database. We will not track the versions of these datasets in the docs. See the CMIP7 guidance pages (https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Experiment_set_up_and_Forcings/#polmip) for guidance about how to use these forcings in PolMIP experiments. ([#462](https://github.com/PCMDI/input4MIPs_CVs/pull/462))
+- Added the PolMIP datasets into our database. We will not track the versions of these datasets in the docs. See the CMIP7 guidance pages [https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Experiment_set_up_and_Forcings/#polmip](https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Experiment_set_up_and_Forcings/#polmip) for guidance about how to use these forcings in PolMIP experiments. ([#462](https://github.com/PCMDI/input4MIPs_CVs/pull/462))
 
 
 ## input4MIPs CVs v6.7.60 (2026-10-12)
@@ -181,7 +181,7 @@ of rst and use slightly different categories.
   Modelling teams that have not begun their simulations should, however,
   use the latest version of the aviation emission forcings as specified above.
   Modelling teams should record the version of the forcing files they use following the CMIP7 guidance
-  (see the 5<sup>th</sup> dot point here https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_modellers/#1-requirements-expectations).
+  (see the 5<sup>th</sup> dot point here [https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_modellers/#1-requirements-expectations](https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_modellers/#1-requirements-expectations)).
 
   If any modelling centres run simulations
   with both the `IIASA-IAMC-*-1-1-2` and `IIASA-IAMC-*-1-1-1` aviation emissions forcing,
@@ -258,7 +258,7 @@ No significant changes.
   Modelling teams that have not begun their simulations should, however,
   use the latest version of the aviation emission forcings as specified above.
   Modelling teams should record the version of the forcing files they use following the CMIP7 guidance
-  (see the 5<sup>th</sup> dot point here https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_modellers/#1-requirements-expectations).
+  (see the 5<sup>th</sup> dot point here [https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_modellers/#1-requirements-expectations](https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_modellers/#1-requirements-expectations)).
 
   If any modelling centres run simulations
   with both the `IIASA-IAMC-*-1-1-2` and `IIASA-IAMC-*-1-1-1` aviation emissions forcing,
