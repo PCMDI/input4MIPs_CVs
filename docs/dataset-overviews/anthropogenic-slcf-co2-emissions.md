@@ -6,7 +6,7 @@
 ## Key contacts
 
 - Names: Rachel Hoesly, Steve Smith
-- Emails: rachel.hoesly@pnnl.gov; ssmith@pnnl.gov
+- Emails: rachel.hoesly@pnnl.gov; stevemi@umd.edu
 
 ## Summary
 
@@ -21,7 +21,7 @@ When handling this data, solid biofuel emissions and speciated NMVOCs
 have the suffix "-supplemental" added to their source ID to avoid inadvertent double counting.
 
 For documentation of the underlying data,
-please keep an eye on https://github.com/JGCRI/CEDS,
+please see the CMIP7 CEDS historical emissions preprint paper ([Hoesly et al., 2026](https://essd.copernicus.org/preprints/essd-2026-752/)) and keep an eye on https://github.com/JGCRI/CEDS,
 which will be updated with more documentation soon.
 
 This data is derived from CEDS' aggregate emissions releases.
