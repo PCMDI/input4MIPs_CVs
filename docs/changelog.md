@@ -22,6 +22,15 @@ of rst and use slightly different categories.
 
 <!-- towncrier release notes start -->
 
+## input4MIPs CVs v6.7.66 (2026-12-14)
+
+
+### 📚 Improved Documentation
+
+- Updated the docs page about how to extra scenarios from source IDs ([#497](https://github.com/PCMDI/input4MIPs_CVs/pull/497))
+- Updated contact details and added pre-print paper for anthropogenic emissions forcings ([#500](https://github.com/PCMDI/input4MIPs_CVs/pull/500))
+
+
 ## input4MIPs CVs v6.7.65 (2026-11-13)
 
 
