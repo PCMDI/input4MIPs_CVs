@@ -22,6 +22,14 @@ of rst and use slightly different categories.
 
 <!-- towncrier release notes start -->
 
+## input4MIPs CVs v6.7.67 (2026-12-21)
+
+
+### 🆕 Features
+
+- Added land-use data for the L scenario under source ID `UofMD-landState-l-3-1` ([#501](https://github.com/PCMDI/input4MIPs_CVs/pull/501))
+
+
 ## input4MIPs CVs v6.7.66 (2026-12-14)
 
 
