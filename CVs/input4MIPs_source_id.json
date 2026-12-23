@@ -3586,7 +3586,139 @@
         "mip_era":"CMIP7",
         "source_version":"3.0"
     },
+    "ImperialCollege-vl-1-0":{
+        "activity_id":"input4MIPs",
+        "authors":[
+            {
+                "affiliations":[
+                    "Imperial College, London"
+                ],
+                "email":"h.graven@imperial.ac.uk",
+                "name":"Heather Graven",
+                "orcid":"0000-0003-3934-2502"
+            }
+        ],
+        "contact":"h.graven@imperial.ac.uk",
+        "dataset_category":[
+            "atmosphericState"
+        ],
+        "further_info_url":"https://profiles.imperial.ac.uk/h.graven",
+        "institution_id":"ImperialCollege",
+        "license_id":"CC BY 4.0",
+        "mip_era":"CMIP7",
+        "source_version":"1.0"
+    },
     "ImperialCollege-ln-1-0":{
+        "activity_id":"input4MIPs",
+        "authors":[
+            {
+                "affiliations":[
+                    "Imperial College, London"
+                ],
+                "email":"h.graven@imperial.ac.uk",
+                "name":"Heather Graven",
+                "orcid":"0000-0003-3934-2502"
+            }
+        ],
+        "contact":"h.graven@imperial.ac.uk",
+        "dataset_category":[
+            "atmosphericState"
+        ],
+        "further_info_url":"https://profiles.imperial.ac.uk/h.graven",
+        "institution_id":"ImperialCollege",
+        "license_id":"CC BY 4.0",
+        "mip_era":"CMIP7",
+        "source_version":"1.0"
+    },
+    "ImperialCollege-l-1-0":{
+        "activity_id":"input4MIPs",
+        "authors":[
+            {
+                "affiliations":[
+                    "Imperial College, London"
+                ],
+                "email":"h.graven@imperial.ac.uk",
+                "name":"Heather Graven",
+                "orcid":"0000-0003-3934-2502"
+            }
+        ],
+        "contact":"h.graven@imperial.ac.uk",
+        "dataset_category":[
+            "atmosphericState"
+        ],
+        "further_info_url":"https://profiles.imperial.ac.uk/h.graven",
+        "institution_id":"ImperialCollege",
+        "license_id":"CC BY 4.0",
+        "mip_era":"CMIP7",
+        "source_version":"1.0"
+    },
+    "ImperialCollege-ml-1-0":{
+        "activity_id":"input4MIPs",
+        "authors":[
+            {
+                "affiliations":[
+                    "Imperial College, London"
+                ],
+                "email":"h.graven@imperial.ac.uk",
+                "name":"Heather Graven",
+                "orcid":"0000-0003-3934-2502"
+            }
+        ],
+        "contact":"h.graven@imperial.ac.uk",
+        "dataset_category":[
+            "atmosphericState"
+        ],
+        "further_info_url":"https://profiles.imperial.ac.uk/h.graven",
+        "institution_id":"ImperialCollege",
+        "license_id":"CC BY 4.0",
+        "mip_era":"CMIP7",
+        "source_version":"1.0"
+    },
+    "ImperialCollege-m-1-0":{
+        "activity_id":"input4MIPs",
+        "authors":[
+            {
+                "affiliations":[
+                    "Imperial College, London"
+                ],
+                "email":"h.graven@imperial.ac.uk",
+                "name":"Heather Graven",
+                "orcid":"0000-0003-3934-2502"
+            }
+        ],
+        "contact":"h.graven@imperial.ac.uk",
+        "dataset_category":[
+            "atmosphericState"
+        ],
+        "further_info_url":"https://profiles.imperial.ac.uk/h.graven",
+        "institution_id":"ImperialCollege",
+        "license_id":"CC BY 4.0",
+        "mip_era":"CMIP7",
+        "source_version":"1.0"
+    },
+    "ImperialCollege-hl-1-0":{
+        "activity_id":"input4MIPs",
+        "authors":[
+            {
+                "affiliations":[
+                    "Imperial College, London"
+                ],
+                "email":"h.graven@imperial.ac.uk",
+                "name":"Heather Graven",
+                "orcid":"0000-0003-3934-2502"
+            }
+        ],
+        "contact":"h.graven@imperial.ac.uk",
+        "dataset_category":[
+            "atmosphericState"
+        ],
+        "further_info_url":"https://profiles.imperial.ac.uk/h.graven",
+        "institution_id":"ImperialCollege",
+        "license_id":"CC BY 4.0",
+        "mip_era":"CMIP7",
+        "source_version":"1.0"
+    },
+    "ImperialCollege-h-1-0":{
         "activity_id":"input4MIPs",
         "authors":[
             {
